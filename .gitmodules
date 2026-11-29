@@ -2,3 +2,8 @@
 	path = usbmuxd
 	url = https://github.com/MineFartsEmbed/usbmuxd
     ignore = dirty
+[submodule "swiftly"]
+	path = swiftly
+	url = https://github.com/MineFartsEmbed/swiftly
+	branch = x86_64-linux
+    ignore = dirty
